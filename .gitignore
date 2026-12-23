@@ -1,5 +1,24 @@
-# Byte-compiled / optimized / DLL files
+.venv*/
+venv/
 __pycache__/
+*.py[cod]
+*.sqlite*
+*.db*
+*.bak*
+*.csv
+backup*/
+*.tmp
+.pytest_cache/
+.DS_Store
+._*
+build/
+dist/
+*.spec
+*.egg-info/
+.ruff_cache/
+
+# Regole Python generiche (dal template GitHub del commit iniziale)
+# Byte-compiled / optimized / DLL files
 *.py[codz]
 *$py.class
 
@@ -8,9 +27,7 @@ __pycache__/
 
 # Distribution / packaging
 .Python
-build/
 develop-eggs/
-dist/
 downloads/
 eggs/
 .eggs/
@@ -21,7 +38,6 @@ sdist/
 var/
 wheels/
 share/python-wheels/
-*.egg-info/
 .installed.cfg
 *.egg
 MANIFEST
@@ -30,7 +46,6 @@ MANIFEST
 #   Usually these files are written by a python script from a template
 #   before PyInstaller builds the exe, so as to inject date/other infos into it.
 *.manifest
-*.spec
 
 # Installer logs
 pip-log.txt
@@ -49,7 +64,6 @@ coverage.xml
 *.py.cover
 *.lcov
 .hypothesis/
-.pytest_cache/
 cover/
 
 # Translations
@@ -154,7 +168,6 @@ activemq-data/
 .envrc
 .venv
 env/
-venv/
 ENV/
 env.bak/
 venv.bak/
@@ -209,7 +222,6 @@ cython_debug/
 tempCodeRunnerFile.py
 
 # Ruff stuff:
-.ruff_cache/
 
 # PyPI configuration file
 .pypirc
